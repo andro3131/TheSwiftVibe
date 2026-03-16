@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <linearGradient id="bgcm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="mug_cm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="lid_cm" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="24" fill="url(#bgcm)"/>
+  <!-- Left mug -->
+  <g opacity="0.3">
+    <path d="M68,165 L78,320 Q80,330 95,330 L135,330 Q150,330 152,320 L162,165Z" fill="url(#mug_cm)"/>
+    <rect x="62" y="140" width="106" height="30" rx="10" fill="url(#lid_cm)"/>
+  </g>
+  <!-- Center mug (hero) -->
+  <g>
+    <ellipse cx="200" cy="345" rx="60" ry="7" fill="rgba(30,41,59,0.12)"/>
+    <path d="M138,148 L152,335 Q154,345 175,345 L225,345 Q246,345 248,335 L262,148Z" fill="url(#mug_cm)"/>
+    <rect x="130" y="116" width="140" height="38" rx="14" fill="url(#lid_cm)"/>
+    <rect x="143" y="106" width="114" height="16" rx="8" fill="#475569"/>
+    <ellipse cx="200" cy="126" rx="20" ry="5" fill="#1e293b"/>
+    <!-- Shine -->
+    <path d="M146,148 L158,335 Q159,340 170,342 L155,148Z" fill="rgba(255,255,255,0.12)"/>
+    <!-- Sleeve -->
+    <path d="M148,215 L152,268 L252,268 L248,215Z" fill="rgba(255,255,255,0.05)"/>
+    <line x1="148" y1="215" x2="253" y2="215" stroke="rgba(255,255,255,0.1)" stroke-width="2"/>
+    <line x1="152" y1="268" x2="248" y2="268" stroke="rgba(255,255,255,0.1)" stroke-width="2"/>
+  </g>
+  <!-- Right mug -->
+  <g opacity="0.3">
+    <path d="M250,175 L258,318 Q260,328 272,328 L305,328 Q317,328 319,318 L327,175Z" fill="url(#mug_cm)"/>
+    <rect x="244" y="152" width="89" height="28" rx="9" fill="url(#lid_cm)"/>
+  </g>
+  <!-- Label -->
+  <text x="200" y="390" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#334155" opacity="0.5">TRAVEL MUGS</text>
+</svg>

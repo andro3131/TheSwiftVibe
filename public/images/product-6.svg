@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <linearGradient id="bg6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef9e7"/>
+      <stop offset="100%" stop-color="#fde2f3"/>
+    </linearGradient>
+    <linearGradient id="bottle6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f472b6"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="cap6" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="shine6" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.35)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="24" fill="url(#bg6)"/>
+  <!-- Shadow -->
+  <ellipse cx="200" cy="345" rx="52" ry="7" fill="rgba(168,85,247,0.12)"/>
+  <!-- Body - fun rounded bottle -->
+  <rect x="148" y="140" width="104" height="190" rx="28" fill="url(#bottle6)"/>
+  <!-- Neck -->
+  <rect x="173" y="100" width="54" height="48" rx="10" fill="url(#bottle6)"/>
+  <!-- Cap - playful color -->
+  <rect x="168" y="70" width="64" height="36" rx="14" fill="url(#cap6)"/>
+  <!-- Straw -->
+  <rect x="210" y="42" width="8" height="40" rx="4" fill="#38bdf8"/>
+  <circle cx="214" cy="42" r="6" fill="#38bdf8"/>
+  <!-- Shine -->
+  <rect x="155" y="140" width="26" height="190" rx="13" fill="url(#shine6)"/>
+  <!-- Fun star decorations -->
+  <polygon points="170,200 173,210 183,210 175,216 178,226 170,220 162,226 165,216 157,210 167,210" fill="rgba(255,255,255,0.3)"/>
+  <polygon points="220,250 222,257 229,257 223,261 225,268 220,264 215,268 217,261 211,257 218,257" fill="rgba(255,255,255,0.25)"/>
+  <circle cx="190" cy="270" r="6" fill="rgba(255,255,255,0.2)"/>
+  <circle cx="230" cy="195" r="5" fill="rgba(255,255,255,0.2)"/>
+  <!-- Grip band -->
+  <rect x="148" y="240" width="104" height="16" rx="8" fill="rgba(255,255,255,0.15)"/>
+</svg>

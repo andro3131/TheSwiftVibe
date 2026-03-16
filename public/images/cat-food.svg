@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <linearGradient id="bgcfd" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef7ee"/>
+      <stop offset="100%" stop-color="#fed7aa"/>
+    </linearGradient>
+    <linearGradient id="cont_cf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ea580c"/>
+      <stop offset="100%" stop-color="#c2410c"/>
+    </linearGradient>
+    <linearGradient id="lid_cf" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="24" fill="url(#bgcfd)"/>
+  <!-- Small container back left -->
+  <g opacity="0.3">
+    <rect x="55" y="210" width="100" height="90" rx="16" fill="url(#cont_cf)"/>
+    <rect x="48" y="188" width="114" height="28" rx="12" fill="url(#lid_cf)"/>
+    <rect x="80" y="178" width="40" height="16" rx="8" fill="#fb923c"/>
+  </g>
+  <!-- Main container center -->
+  <g>
+    <ellipse cx="200" cy="335" rx="78" ry="8" fill="rgba(194,65,12,0.12)"/>
+    <rect x="118" y="190" width="164" height="140" rx="24" fill="url(#cont_cf)"/>
+    <rect x="108" y="154" width="184" height="44" rx="18" fill="url(#lid_cf)"/>
+    <rect x="170" y="136" width="60" height="24" rx="12" fill="#fb923c"/>
+    <rect x="108" y="190" width="184" height="4" rx="2" fill="rgba(255,255,255,0.15)"/>
+    <!-- Shine -->
+    <rect x="126" y="198" width="34" height="125" rx="17" fill="rgba(255,255,255,0.18)"/>
+    <!-- Steam -->
+    <path d="M175,132 Q172,114 178,100" stroke="rgba(249,115,22,0.3)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <path d="M200,130 Q198,110 204,96" stroke="rgba(249,115,22,0.25)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <path d="M225,132 Q222,116 227,104" stroke="rgba(249,115,22,0.2)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- Small container back right -->
+  <g opacity="0.3">
+    <rect x="260" y="220" width="88" height="78" rx="14" fill="url(#cont_cf)"/>
+    <rect x="254" y="200" width="100" height="26" rx="10" fill="url(#lid_cf)"/>
+    <rect x="282" y="190" width="36" height="14" rx="7" fill="#fb923c"/>
+  </g>
+  <!-- Label -->
+  <text x="200" y="390" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#c2410c" opacity="0.5">FOOD CONTAINERS</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e8f4fd"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <linearGradient id="bottle2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="cap2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+    <linearGradient id="shine2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.3)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="24" fill="url(#bg2)"/>
+  <!-- Shadow -->
+  <ellipse cx="200" cy="348" rx="50" ry="7" fill="rgba(37,99,235,0.12)"/>
+  <!-- Body - wider ranger style -->
+  <path d="M152,155 L152,310 Q152,335 177,335 L223,335 Q248,335 248,310 L248,155 Q248,140 230,130 L218,124 L218,100 L182,100 L182,124 L170,130 Q152,140 152,155Z" fill="url(#bottle2)"/>
+  <!-- Cap -->
+  <rect x="174" y="72" width="52" height="34" rx="10" fill="url(#cap2)"/>
+  <!-- Cap ring -->
+  <rect x="178" y="64" width="44" height="14" rx="7" fill="#60a5fa"/>
+  <!-- Carry loop -->
+  <path d="M188,64 Q188,46 200,46 Q212,46 212,64" stroke="#93c5fd" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <!-- Shine -->
+  <path d="M160,155 L160,310 Q160,328 177,330 L177,155 Q160,148 160,155Z" fill="url(#shine2)" opacity="0.6"/>
+  <!-- Middle band -->
+  <rect x="152" y="230" width="96" height="5" rx="2.5" fill="rgba(255,255,255,0.2)"/>
+  <!-- Grip texture -->
+  <rect x="152" y="240" width="96" height="2" rx="1" fill="rgba(255,255,255,0.1)"/>
+  <rect x="152" y="246" width="96" height="2" rx="1" fill="rgba(255,255,255,0.1)"/>
+  <rect x="152" y="252" width="96" height="2" rx="1" fill="rgba(255,255,255,0.1)"/>
+</svg>

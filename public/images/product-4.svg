@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <linearGradient id="bg4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef3e2"/>
+      <stop offset="100%" stop-color="#fde8c8"/>
+    </linearGradient>
+    <linearGradient id="cont4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ea580c"/>
+      <stop offset="100%" stop-color="#c2410c"/>
+    </linearGradient>
+    <linearGradient id="lid4" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+    <linearGradient id="shine4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.3)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="24" fill="url(#bg4)"/>
+  <!-- Shadow -->
+  <ellipse cx="200" cy="328" rx="75" ry="9" fill="rgba(194,65,12,0.12)"/>
+  <!-- Body - round food container -->
+  <rect x="120" y="180" width="160" height="140" rx="22" fill="url(#cont4)"/>
+  <!-- Lid -->
+  <rect x="112" y="148" width="176" height="40" rx="16" fill="url(#lid4)"/>
+  <!-- Lid handle/knob -->
+  <rect x="175" y="132" width="50" height="22" rx="11" fill="#fb923c"/>
+  <!-- Inner lid line -->
+  <rect x="125" y="182" width="150" height="3" rx="1.5" fill="rgba(255,255,255,0.15)"/>
+  <!-- Shine -->
+  <rect x="128" y="188" width="35" height="125" rx="17" fill="url(#shine4)"/>
+  <!-- Steam wisps -->
+  <path d="M170,130 Q168,112 175,100" stroke="rgba(249,115,22,0.3)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M200,128 Q198,108 205,95" stroke="rgba(249,115,22,0.25)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M230,130 Q228,114 233,103" stroke="rgba(249,115,22,0.2)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <!-- Band detail -->
+  <rect x="120" y="250" width="160" height="4" rx="2" fill="rgba(255,255,255,0.15)"/>
+  <rect x="120" y="260" width="160" height="2" rx="1" fill="rgba(255,255,255,0.08)"/>
+</svg>

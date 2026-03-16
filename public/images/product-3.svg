@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f3f3f5"/>
+      <stop offset="100%" stop-color="#e5e5ea"/>
+    </linearGradient>
+    <linearGradient id="mug3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#374151"/>
+      <stop offset="100%" stop-color="#1f2937"/>
+    </linearGradient>
+    <linearGradient id="lid3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4b5563"/>
+      <stop offset="100%" stop-color="#374151"/>
+    </linearGradient>
+    <linearGradient id="shine3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.2)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="24" fill="url(#bg3)"/>
+  <!-- Shadow -->
+  <ellipse cx="200" cy="340" rx="65" ry="8" fill="rgba(31,41,55,0.15)"/>
+  <!-- Body - tapered mug -->
+  <path d="M140,150 L155,330 Q157,340 180,340 L220,340 Q243,340 245,330 L260,150Z" fill="url(#mug3)"/>
+  <!-- Lid -->
+  <rect x="132" y="120" width="136" height="36" rx="12" fill="url(#lid3)"/>
+  <!-- Lid sip hole -->
+  <ellipse cx="200" cy="128" rx="18" ry="5" fill="#1f2937"/>
+  <!-- Lid top -->
+  <rect x="145" y="112" width="110" height="14" rx="7" fill="#4b5563"/>
+  <!-- Shine -->
+  <path d="M148,150 L162,330 Q163,336 175,338 L158,150Z" fill="url(#shine3)"/>
+  <!-- Sleeve band -->
+  <path d="M148,220 L153,270 L253,270 L248,220Z" fill="rgba(255,255,255,0.06)"/>
+  <path d="M148,220 L253,220" stroke="rgba(255,255,255,0.12)" stroke-width="2"/>
+  <path d="M153,270 L248,270" stroke="rgba(255,255,255,0.12)" stroke-width="2"/>
+  <!-- Metallic accent line -->
+  <rect x="132" y="148" width="136" height="3" rx="1.5" fill="rgba(255,255,255,0.15)"/>
+</svg>
