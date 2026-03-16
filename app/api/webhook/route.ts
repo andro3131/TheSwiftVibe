@@ -1,17 +1,23 @@
 import { NextRequest, NextResponse } from "next/server";
 import Stripe from "stripe";
 
-const stripe = new Stripe(process.env.STRIPE_SECRET_KEY || "sk_test_placeholder", {
-  typescript: true,
-});
-
-const endpointSecret = process.env.STRIPE_WEBHOOK_SECRET;
-
 export async function POST(request: NextRequest) {
+  if (!process.env.STRIPE_SECRET_KEY || !process.env.STRIPE_WEBHOOK_SECRET) {
+    return NextResponse.json(
+      { error: "Stripe is not configured" },
+      { status: 503 }
+    );
+  }
+
+  const stripe = new Stripe(process.env.STRIPE_SECRET_KEY, {
+    typescript: true,
+  });
+
+  const endpointSecret = process.env.STRIPE_WEBHOOK_SECRET;
   const body = await request.text();
   const sig = request.headers.get("stripe-signature");
 
-  if (!sig || !endpointSecret) {
+  if (!sig) {
     return NextResponse.json(
       { error: "Missing signature or webhook secret" },
       { status: 400 }

@@ -31,9 +31,12 @@ export default function Cart() {
       const data = await response.json();
       if (data.url) {
         window.location.href = data.url;
+      } else if (data.error) {
+        alert(data.error);
       }
     } catch (error) {
       console.error("Checkout error:", error);
+      alert("Checkout is currently unavailable. Please try again later.");
     }
   };
 
